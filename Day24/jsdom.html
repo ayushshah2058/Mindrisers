@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS dom</title>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+            <li><a href="">Blog</a></li>
+            <li><a href="">Product</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </nav>
+    
+    <h1 id="title">This is my home page</h1>
+
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Asperiores eveniet, nisi et explicabo incidunt, aliquid amet ut atque ea quam quia, commodi natus? Sint repellat veritatis, ab vitae eum error?</p>
+
+    <img src="https://images.pexels.com/photos/40720585/pexels-photo-40720585.jpeg" width="200" alt="image1">
+
+    <img src="https://images.pexels.com/photos/40418072/pexels-photo-40418072.jpeg" width="200" alt="image2">
+
+    <form class="login" action="">
+        <label for="">Username:</label> <br>
+        <input type="text" placeholder="Enter your username">
+        
+        <label for="">Email:</label> <br>
+        <input type="email" placeholder="Enter your email">
+        
+        <label for="">Password:</label> <br>
+        <input type="password" placeholder="Enter your password">
+        <button>Save</button>
+    </form>
+
+    <form class="login" action="">
+        <label for="">Full Name:</label> <br>
+        <input type="text" placeholder="Enter your full name">
+        
+        <label for="">Email:</label> <br>
+        <input type="email" placeholder="Enter your email">
+        
+        <label for="">Password:</label> <br>
+        <input type="password" placeholder="Enter your password">
+        <button>Save</button>
+    </form>
+
+
+    <script>
+        let element;
+        element = document;
+        element = document.all;
+        element = document.all[18];
+        element = document.head;
+        element = document.title;
+        element = document.body;
+        element = document.links;
+        element = document.links[4];
+        element = document.images;
+        element = document.images[1];
+        element = document.forms;
+        element = document.forms[1];
+        element = document.doctype;
+        element = document.URL;
+        element = document.domain;
+        element = document.baseURI;
+        element = document.getElementById("title");
+        element = document.getElementsByClassName("login")[1];
+        element = document.getElementsByTagName("ul");
+
+
+
+        console.log(element)
+
+
+    </script>
+
+
+    
+</body>
+</html>
