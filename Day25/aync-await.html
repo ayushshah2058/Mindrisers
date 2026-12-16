@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- axios cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+  </head>
+  <body>
+    <script>
+      // // get all product data
+      // async function fetchProduct(){
+      //         try{
+      //            let result = await axios.get("https://dummyjson.com/products");
+      //             console.log(result.data.products)
+      //         }catch(error){
+      //             console.log("Error fetching data:", error);
+      //         }
+      // }
+      // fetchProduct()
+
+      // get single product data
+      //  async function fetchSingleProduct(){
+      //         try{
+      //            let result = await axios.get("https://dummyjson.com/products/5");
+      //             console.log(result.data.products)
+      //         }catch(error){
+      //             console.log("Error fetching data:", error);
+      //         }
+      // }
+      // fetchSingleProduct()
+
+      // // single delete data
+      //   async function deleteSingleProduct(){
+      //         try{
+      //            let result = await axios.delete("https://dummyjson.com/products/1");
+      //             console.log(result.data.products)
+      //         }catch(error){
+      //             console.log("Error fetching data:", error);
+      //         }
+      // }
+      // // deleteSingleProduct()
+
+      // updatedata
+      //   async function updateProduct(){
+      //         try{
+      //            let result = await axios.put("https://dummyjson.com/products/1");
+      //             console.log(result.data.products)
+      //         }catch(error){
+      //             console.log("Error fetching data:", error);
+      //         }
+      // }
+      // updateProduct()
+
+    //   async function getProduct(){
+    //       try{
+    //           const res = await axios.get("https://dummyjson.com/products/");
+    //           console.log(res.data.id)
+    //       }
+    //       catch(error){
+    //           console.log("error", error)
+    //       }
+    //   }
+    //   getProduct()
+
+    // //   fecth data
+    //   function a() {
+    //     fetch("https://dummyjson.com/users")
+    //       .then((res) => res.json())
+    //       .then(console.log);
+    //   }
+    //   a();
+
+    // add product
+    async function putProduct(){
+        try{
+            const response = await axios.put("https://dummyjson.com/users/2",
+                {
+                    firstName: "Ayush",
+                    lastName: "Shah",
+                    age: 25
+                }
+            )
+            console.log(response)
+            document.write(`<h1>age: ${response.data.age} </h1>`)
+        }
+        catch(error){
+            console.log("Error adding data", error)
+        }
+    }
+    putProduct()
+
+
+
+
+
+    </script>
+  </body>
+</html>

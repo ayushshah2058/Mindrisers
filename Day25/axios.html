@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- axios cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.20.0/dist/axios.min.js"></script>
+  </head>
+  <body>
+    <script>
+
+      // // get Data =>
+      // async function getUsers(){
+      //     try{
+      //         const result = await axios.get("https://dummyjson.com/users/10")
+      //         clg(result)
+      //     }
+      //     catch(error){
+      //         console.log("Error fetching users", error)
+      //     }
+      // }
+
+      // getUsers();
+
+
+      // post Data => Create
+      // async function postData(){
+      //     try {
+      //       const result = await axios.post("https://dummyjson.com/users/add",
+      //         {
+      //           id: 31,
+      //           firstName: "Ayush",
+      //           lastName: "shah"
+       
+      //         }
+      //       )
+      //       console.log(result)
+      //     }
+      //     catch(error){
+      //       console.log("Error posting data", error)
+      //     }
+      // }
+      // postData()
+
+      // put Data => Update
+
+    // async function putData(){
+    //   try { 
+    //     const result = await axios.put("https://dummyjson.com/users/2",
+    //       {
+    //         firstName: "Ayush",
+    //         lastName: "Shah"
+    //       }
+    //     )
+    //     console.log(result)
+    //     document.write(result.data.firstName)
+    //     document.write(result.data.lastName)
+        
+    //   } catch (error) {
+    //     console.log("Error puting data",error)
+        
+    //   }
+    // }
+
+    // putData()
+
+
+    //   // patch Data => Update
+    //   async function patchData(){
+    //      try { 
+    //     const result = await axios.put("https://dummyjson.com/users/29",
+    //       {
+    //         firstName: "Ayush",
+    //         lastName: "Shah"
+    //       }
+    //     )
+    //     console.log(result)
+    //     document.write(result.data.firstName)
+    //     document.write(result.data.lastName)
+        
+    //   } catch (error) {
+    //     console.log("Error patching data",error)
+        
+    //   }
+    // }
+
+    // patchData()
+
+      // detet Data => delete
+      async function deleteData(){
+           try { 
+        const result = await axios.delete("https://dummyjson.com/users/2"
+        )
+        console.log(result)
+        document.write(result.data.firstName)
+        document.write(result.data.lastName)
+        
+      } catch (error) {
+        console.log("Error deleteing data",error)
+        
+      }
+    }
+
+    deleteData()
+
+        </script>
+  </body>
+</html>
