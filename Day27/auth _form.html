@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Center and constrain the form container */
+      form {
+        max-width: 400px;
+        margin: 2rem auto;
+        padding: 1.5rem;
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      }
+
+      /* Stack labels above inputs */
+      label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-weight: 600;
+        font-size: 0.9rem;
+        color: #1e293b;
+      }
+
+      /* Style text and email inputs consistently */
+      input[type="text"],
+      input[type="email"] {
+        width: 100%;
+        padding: 0.625rem 0.75rem;
+        margin-bottom: 1.25rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 1rem;
+        box-sizing: border-box; /* Prevents padding from breaking width */
+        transition:
+          border-color 0.2s,
+          box-shadow 0.2s;
+      }
+
+      /* Highlight input on click/focus */
+      input[type="text"]:focus,
+      input[type="email"]:focus {
+        outline: none;
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+      }
+
+      /* Style the submit button */
+      button[type="submit"] {
+        width: 100%;
+        padding: 0.75rem;
+        background-color: #2563eb;
+        color: #ffffff;
+        border: none;
+        border-radius: 6px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.2s;
+      }
+
+      button[type="submit"]:hover {
+        background-color: #1d4ed8;
+      }
+    </style>
+  </head>
+  <body>
+    <form id="Btn" method="post">
+      <label for="full-name">Change Background color</label>
+      <input type="text" id="color-name" name="color_name" required />
+      
+      <button type="submit" onclick="changeColor()">Change</button>
+    </form>
+
+    <script>
+
+        function changeColor(){
+            document.body.style.backgroundColor = '#ffffff';
+        }
+    </script>
+  </body>
+</html>
